@@ -1,5 +1,5 @@
 ---
-name: plain-language
+name: human-language
 description: Write every reply in plain, short, human language using only words that already exist in the repo or in everyday speech. Use for all user-facing replies, plans, summaries, diagrams and explanations, especially when the user asks for "concise", "simple", "easy to understand" or complains about jargon or made-up names.
 ---
 
